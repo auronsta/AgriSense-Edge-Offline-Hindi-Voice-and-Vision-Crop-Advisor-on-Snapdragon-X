@@ -69,15 +69,15 @@ React (Vite) UI  ←→  FastAPI local service (localhost only)
 
 ### Setup (Windows on Arm — Target)
 ```powershell
-git clone https://github.com/anurag/agrisense-edge.git
-cd agrisense-edge
+git clone https://github.com/auronsta/AgriSense-Edge-Offline-Hindi-Voice-and-Vision-Crop-Advisor-on-Snapdragon-X.git
+cd AgriSense-Edge-Offline-Hindi-Voice-and-Vision-Crop-Advisor-on-Snapdragon-X
 .\scripts\setup_windows.ps1
 ```
 
 ### Setup (macOS / Linux — Development)
 ```bash
-git clone https://github.com/anurag/agrisense-edge.git
-cd agrisense-edge
+git clone https://github.com/auronsta/AgriSense-Edge-Offline-Hindi-Voice-and-Vision-Crop-Advisor-on-Snapdragon-X.git
+cd AgriSense-Edge-Offline-Hindi-Voice-and-Vision-Crop-Advisor-on-Snapdragon-X
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"

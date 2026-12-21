@@ -450,7 +450,7 @@ def create_deck(output_path: Path):
 
     tb_sub = s10.shapes.add_textbox(Inches(0.8), Inches(6.8), Inches(11.733), Inches(0.45))
     p_sub = tb_sub.text_frame.paragraphs[0]
-    p_sub.text = "GitHub: https://github.com/Anurag-M1/AgriSense-Edge-Offline-Hindi-Voice-and-Vision-Crop-Advisor-on-Snapdragon-X  |  Release: v1.0"
+    p_sub.text = "GitHub: https://github.com/auronsta/AgriSense-Edge-Offline-Hindi-Voice-and-Vision-Crop-Advisor-on-Snapdragon-X  |  Release: v1.0"
     p_sub.font.size = Pt(11)
     p_sub.font.color.rgb = ACCENT_AMBER
 

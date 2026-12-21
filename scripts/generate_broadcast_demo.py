@@ -446,7 +446,7 @@ def render_all_frames(pipe_stdin):
 
             # Footer
             draw.rounded_rectangle([(modal_x1 + 40, modal_y2 - 80), (modal_x2 - 40, modal_y2 - 25)], radius=8, fill=(24, 42, 31), outline=CARD_BORDER, width=1)
-            draw.text((modal_x1 + 60, modal_y2 - 62), "GitHub: https://github.com/Anurag-M1/AgriSense-Edge-Offline-Hindi-Voice-and-Vision-Crop-Advisor-on-Snapdragon-X  |  Tag: v1.0", font=FONT_BODY, fill=ACCENT_AMBER)
+            draw.text((modal_x1 + 60, modal_y2 - 62), "GitHub: https://github.com/auronsta/AgriSense-Edge-Offline-Hindi-Voice-and-Vision-Crop-Advisor-on-Snapdragon-X  |  Tag: v1.0", font=FONT_BODY, fill=ACCENT_AMBER)
 
         # ── SUBTITLES AT BOTTOM (Y: 990 to 1060) ──
         if t_sec < 13.5:
